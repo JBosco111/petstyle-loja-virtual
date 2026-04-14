@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pet&Style — Loja de produtos estilosos para pets</title>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'brand-blue': '#2563EB',
+              'brand-orange': '#FB923C',
+              'brand-pink': '#EC4899'
+            }
+          }
+        }
+      }
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="antialiased text-gray-800 bg-gray-50">
+
+    <!-- Header -->
+    <header class="bg-white shadow-sm">
+      <div class="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
+        <a class="flex items-center gap-3" href="#">
+          <img src="assets/logo.png" alt="Pet&Style" class="w-25 h-20 object-cover rounded" />
+          <div>
+            <h1 class="text-lg font-semibold">Pet&Style</h1>
+            <p class="text-xs text-gray-500">Produtos com estilo para seu pet</p>
+          </div>
+        </a>
+
+        <nav class="hidden md:flex gap-6 items-center">
+          <a href="#produtos" class="text-gray-700 hover:text-brand-blue">Produtos</a>
+          <a href="#depoimentos" class="text-gray-700 hover:text-brand-blue">Depoimentos</a>
+          <a href="#contato" class="text-gray-700 hover:text-brand-blue">Contato</a>
+          <button class="ml-4 bg-brand-blue text-white px-4 py-2 rounded-md hover:bg-brand-blue/90">Comprar</button>
+        </nav>
+
+        <div class="md:hidden">
+          <button aria-label="Abrir menu" class="text-gray-700">☰</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="max-w-6xl mx-auto px-4 py-12 flex flex-col-reverse md:flex-row items-center gap-8">
+      <div class="md:w-1/2">
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-gray-900">Estilo e conforto para seu melhor amigo</h2>
+        <p class="mt-4 text-gray-600">Descubra camas, brinquedos e acessórios com design exclusivo — feitos para pets que merecem destaque.</p>
+        <div class="mt-6 flex gap-4">
+          <a href="#produtos" class="bg-pink-500 text-white px-5 py-3 rounded-md shadow hover:bg-pink-600">Ver produtos</a>
+          <a href="#contato" class="border border-pink-500 text-pink-500 px-5 py-3 rounded-md hover:bg-pink-50">Fale conosco</a>
+        </div>
+      </div>
+      <div class="md:w-1/2 flex justify-center">
+        <img src="assets/seção hero.png" alt="Pet estiloso" class="w-full max-w-2xl rounded-2xl shadow-2xl object-cover" />
+      </div>
+    </section>
+
+    <!-- Produtos -->
+    <section id="produtos" class="max-w-6xl mx-auto px-4 py-12">
+      <h3 class="text-2xl font-bold text-gray-900">Nossos Produtos</h3>
+      <p class="text-gray-600 mt-2">Seleção de produtos pensados para conforto e estilo.</p>
+
+      <div class="mt-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Card 1 -->
+        <article class="bg-white rounded-lg shadow-sm overflow-hidden">
+          <img src="assets/caminha.png" alt="Caminha" class="w-full h-40 object-cover" />
+          <div class="p-4">
+            <h4 class="font-semibold">Caminha Confort</h4>
+            <p class="text-sm text-gray-500 mt-1">Macia, lavável e disponível em várias cores.</p>
+            <div class="mt-4 flex items-center justify-between">
+              <span class="font-bold text-brand-orange">R$ 129,90</span>
+              <button class="bg-brand-pink text-white px-3 py-1 rounded">Adicionar</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="bg-white rounded-lg shadow-sm overflow-hidden">
+          <img src="assets/Brinquedo.jpg" alt="Brinquedo" class="w-full h-50 object-cover" />
+          <div class="p-4">
+            <h4 class="font-semibold">Brinquedo Interativo</h4>
+            <p class="text-sm text-gray-500 mt-1">Estimula a mente e diverte por horas.</p>
+            <div class="mt-4 flex items-center justify-between">
+              <span class="font-bold text-brand-orange">R$ 49,90</span>
+              <button class="bg-brand-pink text-white px-3 py-1 rounded">Adicionar</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="bg-white rounded-lg shadow-sm overflow-hidden">
+          <img src="assets/coleira.jpg" alt="Coleira" class="w-full h-50 object-cover" />
+          <div class="p-4">
+            <h4 class="font-semibold">Coleira Premium</h4>
+            <p class="text-sm text-gray-500 mt-1">Ajustável e com design moderno.</p>
+            <div class="mt-4 flex items-center justify-between">
+              <span class="font-bold text-brand-orange">R$ 69,90</span>
+              <button class="bg-brand-pink text-white px-3 py-1 rounded">Adicionar</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="bg-white rounded-lg shadow-sm overflow-hidden">
+          <img src="assets/comedouro.jpg" alt="Acessório" class="w-full h-50 object-cover" />
+          <div class="p-4">
+            <h4 class="font-semibold">Comedouro Automático</h4>
+            <p class="text-sm text-gray-500 mt-1">Prática para levar seu pet com segurança.</p>
+            <div class="mt-4 flex items-center justify-between">
+              <span class="font-bold text-brand-orange">R$ 399,90</span>
+              <button class="bg-brand-pink text-white px-3 py-1 rounded">Adicionar</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Depoimentos -->
+    <section id="depoimentos" class="max-w-6xl mx-auto px-4 py-12">
+      <h3 class="text-2xl font-bold">O que nossos clientes dizem</h3>
+      <div class="mt-6 grid grid-cols-1 md:grid-cols-3 gap-6">
+        <blockquote class="bg-white p-6 rounded-lg shadow">
+          <p class="text-gray-700">"A caminha é incrível — meu gato dorme o dia todo!"</p>
+          <footer class="mt-4 text-sm text-gray-500">— Camila, cliente satisfeita</footer>
+        </blockquote>
+
+        <blockquote class="bg-white p-6 rounded-lg shadow">
+          <p class="text-gray-700">"O brinquedo é super resistente. Recomendo!"</p>
+          <footer class="mt-4 text-sm text-gray-500">— João, tutor do Thor</footer>
+        </blockquote>
+
+        <blockquote class="bg-white p-6 rounded-lg shadow">
+          <p class="text-gray-700">"Atendimento rápido e produto com ótimo acabamento."</p>
+          <footer class="mt-4 text-sm text-gray-500">— Ana, apaixonada por pets</footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="max-w-6xl mx-auto px-4 py-12">
+      <h3 class="text-2xl font-bold">Contato</h3>
+      <p class="text-gray-600 mt-1">Tem dúvidas? Entre em contato conosco.</p>
+
+      <div class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div class="bg-white p-6 rounded-lg shadow">
+          <h4 class="font-semibold">Informações</h4>
+          <p class="mt-2 text-gray-600">Email: contato@petstyle.com<br>Telefone: (11) 99999-9999</p>
+        </div>
+
+        <form class="bg-white p-6 rounded-lg shadow space-y-4">
+          <div>
+            <label class="block text-sm font-medium text-gray-700">Nome</label>
+            <input type="text" class="mt-1 block w-full border border-gray-200 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-pink-300" placeholder="Seu nome" />
+          </div>
+          <div>
+            <label class="block text-sm font-medium text-gray-700">Email</label>
+            <input type="email" class="mt-1 block w-full border border-gray-200 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-pink-300" placeholder="seu@email.com" />
+          </div>
+          <div>
+            <label class="block text-sm font-medium text-gray-700">Mensagem</label>
+            <textarea rows="4" class="mt-1 block w-full border border-gray-200 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-pink-300" placeholder="Escreva sua mensagem..."></textarea>
+          </div>
+          <div>
+            <button class="bg-pink-500 text-white px-4 py-2 rounded hover:bg-pink-600">Enviar mensagem</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <footer class="bg-white border-t mt-12">
+      <div class="max-w-6xl mx-auto px-4 py-6 text-center text-sm text-gray-500">© 2026 Pet&Style — Todos os direitos reservados</div>
+    </footer>
+
+  </body>
+</html>
